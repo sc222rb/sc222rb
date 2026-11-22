@@ -4,12 +4,12 @@
 <!--[![Portfolio]-->
 **About me:**
 - 🎓 Higher Education Diploma in Computer Science from Linnaeus University
-- 💻 Full-stack developer with experience in generative AI and SaaS development
-  -  I previously built generative AI tools for the manufacturing industry, integrating AI models into full-stack systems and deploying production-ready solutions with Docker.
-  -  Currently, I work on a SaaS platform for the automotive sales and service industry, focusing on API design, React/TypeScript frontend development, and scalable backend systems on AWS.
-- 🔭 As I continue to grow in my career as a software developer, my current priority is to strengthen my fundamentals.
-- 💬 Ask me about data visualization or my journey from healthcare to becoming a developer while on parental leave.
-- ☁️ Currently Exploring: DevOps and cloud technologies
+- 💻 Full-Stack Developer with experience in SaaS development and Generative AI
+  -  Previously developed AI-powered automation tools for the manufacturing industry, integrating LLM APIs into web applications and using Docker for deployment.
+  -  Currently developing a B2B SaaS platform for the automotive sales and service industry, working with TypeScript, React, NestJS/Node.js, MySQL, and AWS. My work includes API implementation, database integration, and frontend development.
+- 🔭 Currently focused on strengthening my software development fundamentals and deepening my technical knowledge.
+- 💬 Ask me about data visualization or my journey from healthcare to software development while on parental leave.
+- ☁️ Currently exploring: DevOps and cloud technologies.
 
 **My Skills:**
 
